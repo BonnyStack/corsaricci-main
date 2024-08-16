@@ -1,0 +1,10 @@
+{
+	"name": "functions",
+	"version": "0.0.1",
+	"main": "index.js",
+	"author": "GIULIO BRAZZO",
+	"license": "MIT",
+	"dependencies": {
+		"stripe": "^14.23.0"
+	}
+}
